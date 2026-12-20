@@ -16,9 +16,9 @@ ticket's status, description, epic, and a one-click assign action:
 ## Setup
 
 ```bash
-npm install
+pnpm install
 cp .env.example .env   # then fill in your Jira site, email, and API token
-npm run dev
+pnpm dev
 ```
 
 Create an API token at
@@ -52,6 +52,6 @@ Open <http://localhost:5173/?mock=1> to play with ~40 fake tickets.
 
 ## Scripts
 
-- `npm run dev` — start the app
-- `npm run test` — unit tests for the JQL builder, ADF flattener, and wheel math
-- `npm run typecheck` / `npm run build`
+- `pnpm dev` — start the app
+- `pnpm test` — unit tests for the JQL builder, ADF flattener, and wheel math
+- `pnpm typecheck` / `pnpm build`
